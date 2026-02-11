@@ -21,6 +21,7 @@ This project uses `github.com/shopspring/decimal` for financial precision (avoid
 ## Run
 
 go mod tidy
+
 go run .
 
 ## Test
